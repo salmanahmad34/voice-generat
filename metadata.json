@@ -1,0 +1,6 @@
+{
+  "name": "KathaVoice Studio",
+  "description": "Hindi, English, and Hinglish text-to-speech voiceover studio with deep storytelling narration and smart number pronunciation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
